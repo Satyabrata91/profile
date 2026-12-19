@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Satyabrata! I’m a Web Developer who thinks like a UI Designer and creates like a Video Editor. In a world where technology is moving faster than ever, I specialize in bridging the gap between complex AI Development and human-centric design.<br><br>My toolkit is diverse because I believe great products require a holistic approach. I build the engine (Web/AI), design the body (UI), and film the journey (Video). I am deeply passionate about the 'what’s next' in tech and am currently seeking opportunities to collaborate with forward-thinking teams and individuals.
+Hi, I’m Satyabrata! I’m a Web Developer who thinks like a UI Designer. In a world where technology is moving faster than ever, I specialize in bridging the gap between complex AI Development and human-centric design.<br><br>My toolkit is diverse because I believe great products require a holistic approach. I build the engine (Web/AI), design the body (UI), and film the journey (Video). I am deeply passionate about the 'what’s next' in tech and am currently seeking opportunities to collaborate with forward-thinking teams and individuals.
 
 
 ## 🌐 Socials:
